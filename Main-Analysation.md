@@ -1,3 +1,5 @@
+![visio image](https://cloud.githubusercontent.com/assets/11565021/6745253/ab6e1d56-ceef-11e4-86d7-bf9bd89d3345.png)
+
 GET vehicle class details
 DISPLAY vehicle details
 WHILE (count <10)
