@@ -12,7 +12,9 @@ END
 
 Things the code is missing:
 
-•	A proper java.util.
-•	A proper message to the user
-•	A link to the other pages in the program, the vehicle given is static input.
-•	
+•	A proper java.util.  
+
+•	A proper message to the user  
+
+•	A link to the other pages in the program, the vehicle given is static input.  
+	
